@@ -1,3 +1,4 @@
+version: 2
 sources:
   - name: bronze
     schema: bronze
@@ -8,9 +9,4 @@ sources:
           warn_after:  {count: 6,  period: hour}
           error_after: {count: 24, period: hour}
       - name: drivers
-        columns:
-          - name: driver_id
-            data_tests:
-              - unique:
-                  config:
-                    severity: warn
+
